@@ -1,0 +1,4 @@
+jobs:
+  labview-ci:
+    uses: elijah286/LabVIEW-CI-with-Containers/.github/workflows/labview-ci.reusable.yml@v4
+    secrets: inherit
