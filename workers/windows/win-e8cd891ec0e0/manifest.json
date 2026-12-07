@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "platform": "windows",
+  "version": "win-e8cd891ec0e0",
+  "labview_version": "2026",
+  "base_image": "ghcr.io/elijah286/labview-ci-with-containers-labview-base:2026q1",
+  "base_digest": "sha256:5c4dc70ef6dcce56be4c48cc35d3e196bd1f0aba19474be3686804c0b40e0616",
+  "seed_image": "ghcr.io/elijah286/labview-ci-with-containers-labview-base:2026q1",
+  "seed_digest": "sha256:5c4dc70ef6dcce56be4c48cc35d3e196bd1f0aba19474be3686804c0b40e0616",
+  "worker_layer": "seed-only-copy",
+  "copied_from_base": true,
+  "image_ref": "ghcr.io/ak-concept/dqmh_eventlogger-labview:win-e8cd891ec0e0",
+  "build_date": "2026-12-07T15:16:34Z",
+  "git_sha": "8f8702de0ab832b1b52d3e751ffc4cebac2a8d13",
+  "run_url": "https://github.com/AK-concept/DQMH_EventLogger/actions/runs/47851962743",
+  "vipc": [],
+  "vipm_raw": "",
+  "vipm_packages": [],
+  "nipkg_raw": "",
+  "nipkg_packages": []
+}
