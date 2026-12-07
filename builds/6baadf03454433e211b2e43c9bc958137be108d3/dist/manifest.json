@@ -1,0 +1,23 @@
+{
+    "repo":  "AK-concept/DQMH_EventLogger",
+    "sha":  "6baadf03454433e211b2e43c9bc958137be108d3",
+    "ref":  "refs/heads/main",
+    "platform":  "windows",
+    "arch":  "AMD64",
+    "labview_version":  "LabVIEW 2026",
+    "built_at":  "2026-12-07T15:44:16Z",
+    "specs":  [
+                  {
+                      "project":  "EventLogger\\EventLogger.lvproj",
+                      "name":  "EventLogger",
+                      "type":  "Packed Library",
+                      "target":  "My Computer",
+                      "status":  "failed",
+                      "outputs":  [
+
+                                  ],
+                      "message":  "ExecuteBuildSpec exited 2",
+                      "duration":  35.8
+                  }
+              ]
+}
