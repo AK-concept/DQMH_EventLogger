@@ -1,0 +1,3 @@
+AK	2025_08_27
+- add new message "newLogSection" to separate log Messages
+- catch all error Messages from all DQMH Modules
