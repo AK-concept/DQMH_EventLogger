@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "sha": "6baadf03454433e211b2e43c9bc958137be108d3",
+    "short": "6baadf0",
+    "platform": "windows",
+    "repo": "AK-concept/DQMH_EventLogger",
+    "pages_url": "https://AK-concept.github.io/DQMH_EventLogger",
+    "pages_base": "../..",
+    "commit": {
+      "message": "Merge branch 'main' of https://github.com/AK-concept/DQMH_EventLogger",
+      "author": "info@ak-concept.de",
+      "date": "2026-12-07T16:28:40+01:00"
+    },
+    "generated_utc": "2026-12-07 15:49 UTC",
+    "analysis_date": "Monday, December 7, 2026 3:49:02 PM",
+    "duration": "00:02:27.06"
+  },
+  "summary": {
+    "vis_analyzed": 82,
+    "tests_run": 8521,
+    "passed": 8124,
+    "failed": 397,
+    "skipped": 0,
+    "findings": 342,
+    "vis_with_findings": 64
+  },
+  "errors": {
+    "vi_not_loadable": 0,
+    "test_not_loadable": 0,
+    "test_not_runnable": 0,
+    "test_error_out": 7
+  },
+  "rule_counts": [
+    {
+      "test": "Separate Compiled Code Setting",
+      "severity": "style",
+      "count": 64,
+      "vi_count": 64
+    },
+    {
+      "test": "Enabled Debugging",
+      "severity": "performance",
+      "count": 49,
+      "vi_count": 49
+    },
+    {
+      "test": "Spell Check",
+      "severity": "documentation",
+      "count": 43,
+      "vi_count": 22
+    },
+    {
+      "test": "Reentrant VI Issues",
+      "severity": "correctness",
+      "count": 35,
+      "vi_count": 22
+    },
+    {
+      "test": "Wire Bends",
+      "severity": "style",
+      "count": 27,
+      "vi_count": 17
+    },
+    {
+      "test": "Wires Under Objects",
+      "severity": "style",
+      "count": 22,
+      "vi_count": 12
+    },
+    {
+      "test": "Error Cluster Wired",
+      "severity": "correctness",
+      "count": 18,
+      "vi_count": 12
+    },
+    {
+      "test": "Broken VI",
+      "severity": "correctness",
+      "count": 13,
+      "vi_count": 13
+    },
+    {
+      "test": "Backwards Wires",
+      "severity": "style",
+      "count": 11,
+      "vi_count": 9
+    },
+    {
+      "test": "Approved Bookmark Tags",
+      "severity": "style",
+      "count": 9,
+      "vi_count": 4
+    },
+    {
+      "test": "Diagram Size",
+      "severity": "style",
+      "count": 9,
+      "vi_count": 9
+    },
+    {
+      "test": "Panel Size and Position",
+      "severity": "style",
+      "count": 8,
+      "vi_count": 7
+    },
+    {
+      "test": "Control Alignment",
+      "severity": "style",
+      "count": 7,
+      "vi_count": 7
+    },
+    {
+      "test": "Alignment Grid Setting",
+      "severity": "style",
+      "count": 6,
+      "vi_count": 6
+    },
+    {
+      "test": "Comment Usage",
+      "severity": "documentation",
+      "count": 3,
+      "vi_count": 3
+    },
+    {
+      "test": "String Constant Style",
+      "severity": "style",
+      "count": 3,
+      "vi_count": 2
+    },
+    {
+      "test": "VI Documentation",
+      "severity": "documentation",
+      "count": 3,
+      "vi_count": 3
+    },
+    {
+      "test": "Built Application Compatibility",
+      "severity": "correctness",
+      "count": 2,
+      "vi_count": 1
+    },
+    {
+      "test": "Auto Error Handling Enabled",
+      "severity": "correctness",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Control Terminal Wiring",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Cyclomatic Complexity",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Default Icon",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Diagram Count",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Font Usage",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Node Count",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Tunnel Position",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Wait in While Loop",
+      "severity": "correctness",
+      "count": 1,
+      "vi_count": 1
+    },
+    {
+      "test": "Wire Sources",
+      "severity": "style",
+      "count": 1,
+      "vi_count": 1
+    }
+  ]
+}
