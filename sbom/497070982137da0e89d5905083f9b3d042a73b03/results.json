@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "sha": "497070982137da0e89d5905083f9b3d042a73b03",
+  "short": "4970709",
+  "platform": "windows",
+  "repo": "AK-concept/DQMH_EventLogger",
+  "pages_url": "https://AK-concept.github.io/DQMH_EventLogger",
+  "dash_url": "https://AK-concept.github.io/DQMH_EventLogger/",
+  "labview_version": "2026",
+  "commit": {
+   "message": "vipc eingefügt",
+   "author": "info@ak-concept.de",
+   "date": "2026-12-11T13:52:23+01:00"
+  },
+  "generated_utc": "2026-12-11 13:06 UTC",
+  "spdx_version": "CycloneDX 1.5",
+  "created": ""
+ },
+ "summary": {
+  "total_packages": 1
+ },
+ "platforms": [
+  {
+   "id": "windows",
+   "url": null
+  },
+  {
+   "id": "linux",
+   "url": "linux/results.json"
+  }
+ ],
+ "packages": [
+  {
+   "name": "ni-labview-2026-vilib",
+   "version": "26.1.2.49158-0+f6",
+   "vendor": "National Instruments"
+  }
+ ],
+ "tooling": {
+  "missing": []
+ }
+}
